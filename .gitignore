@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# experimental outputs are not part of the repository (see README)
+evaluation/runs/
+fed_runs*/
+step_*/
+*.safetensors
+# third-party repositories cloned next to the code (see README)
+evaluation/EM_git/
+*.log
